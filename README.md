@@ -15,7 +15,7 @@ This repo includes:
 
 ### Install
 ```bash
-python -m venv .venv
+python3 -m venv .venv
 source .venv/bin/activate  # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-cp .env.example .env  # edit if needed
+python3 simple_pipeline.py sample_data.csv

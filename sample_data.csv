@@ -1,7 +1,13 @@
 order_id,order_date,customer_name,customer_email,product_sku,product_name,product_color,product_size,unit_price,currency,quantity,tax_rate,discount,note
-A-1001,2024-11-01 10:33,Ali Ahmad,ali@example.com,TSHIRT-001,Classic T-Shirt,Black,M,19.99,USD,2,0.1,0,web
-A-1001,2024-11-01 10:33,Ali Ahmad,ali@example.com,TSHIRT-001,Classic T-Shirt,Black,L,19.99,USD,1,10%,0,
-A-1002,01/11/2024 15:20,Maya Saleh,maya@example.com,MUG-200,Stoneware Mug (SKU MUG-200),Blue,,$12.50,USD,3,0.05,1.50,promo
-,,No Name,,MUG-200,Stoneware Mug,blue,,12,usd,1,,,
-A-1002,2024-11-01 15:20:00,Maya Saleh,maya@example.com,MUG-200,Stoneware Mug,Blue,,12.50,USD,3,5%,1.50,duplicate row should be dropped
-A-1003,2024/11/02 09:00,Amr Taha,amr@example.com,BAG-10,Canvas Tote Bag,Khaki,,USD 25.00,USD,1,0.1,0,
+A-1001,2024-11-01 10:33:00,Ali Ahmad,ali@example.com,TSHIRT-001,Classic T-Shirt,Black,M,19.99,USD,2,0.1,0,web
+A-1001,2024-11-01 10:33:00,Ali Ahmad,ali@example.com,TSHIRT-001,Classic T-Shirt,Black,L,19.99,USD,1,0.1,0,
+A-1002,2024-11-01 15:20:00,Maya Saleh,maya@example.com,MUG-200,Stoneware Mug,Blue,,12.50,USD,3,0.05,1.50,promo
+A-1003,2024-11-02 09:00:00,Amr Taha,amr@example.com,BAG-10,Canvas Tote Bag,Khaki,,25.00,USD,1,0.1,0,
+A-1004,2024-11-02 11:45:00,Lina Khalil,lina@example.com,TSHIRT-002,Vintage T-Shirt,White,S,22.00,USD,1,0.08,2.00,web
+A-1004,2024-11-02 11:45:00,Lina Khalil,lina@example.com,TSHIRT-002,Vintage T-Shirt,White,M,22.00,USD,2,0.08,0,
+A-1005,2024-11-03 14:30:00,Samir Nasser,samir@example.com,HAT-50,Baseball Cap,Red,,15.00,USD,1,0.07,0,promo
+A-1006,2024-11-03 16:10:00,Rana Fathi,rana@example.com,BAG-20,Leather Shoulder Bag,Brown,,45.00,USD,1,0.12,5.00,
+A-1007,2024-11-04 09:20:00,Omar Saeed,omar@example.com,MUG-210,Ceramic Mug,Green,,11.50,USD,4,0.05,0,web
+A-1008,2024-11-04 10:00:00,Hana Adel,hana@example.com,TSHIRT-003,Sport T-Shirt,Blue,L,20.00,USD,3,0.1,0,
+A-1009,2024-11-05 13:15:00,Karim Ali,karim@example.com,HOODIE-01,Hooded Sweatshirt,Black,XL,35.00,USD,2,0.15,5.00,promo
+A-1010,2024-11-05 14:50:00,Sara Omar,sara@example.com,TSHIRT-001,Classic T-Shirt,Black,S,19.99,USD,1,0.1,0,web
